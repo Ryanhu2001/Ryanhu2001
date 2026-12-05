@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="610" viewBox="0 0 480 610" role="img" aria-labelledby="title desc">
 <title id="title">Ryan — Codex NightView, mint edition</title>
-<desc id="desc">71,163,689,030 Codex tokens from Token Monitor across 137 completed dates, 2026-07-20 to 2026-12-03. Cache and reasoning are included once in the exported total. A 13-week isometric calendar adapted from GitHub Profile 3D Contrib NightView. Heights are logarithmic. Missing dates are unknown, not zero. All-device coverage is not established.</desc>
+<desc id="desc">71,240,400,031 Codex tokens from Token Monitor across 138 completed dates, 2026-07-20 to 2026-12-04. Cache and reasoning are included once in the exported total. A 13-week isometric calendar adapted from GitHub Profile 3D Contrib NightView. Heights are logarithmic. Missing dates are unknown, not zero. All-device coverage is not established.</desc>
 <style>text{font-family:Ubuntu,Helvetica,Arial,sans-serif}.tower{transform-box:fill-box;transform-origin:center bottom;animation:grow 2.2s ease-out both}@keyframes grow{from{transform:scaleY(.025)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.tower{animation:none}}</style>
 <rect width="480" height="610" fill="#00000f"/>
 <text x="22" y="32" font-size="15" fill="#a6e3df" font-weight="600" text-anchor="start" letter-spacing="1">CODEX · NIGHT VIEW</text>
-<text x="22" y="55" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >Jul 20 — Dec 03, 2026</text>
-<text x="22" y="101" font-size="33" fill="#a6e3df" font-weight="600" text-anchor="start" >71.16B</text>
+<text x="22" y="55" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >Jul 20 — Dec 04, 2026</text>
+<text x="22" y="101" font-size="33" fill="#a6e3df" font-weight="600" text-anchor="start" >71.24B</text>
 <text x="22" y="122" font-size="12" fill="#eeeeff" font-weight="400" text-anchor="start" >recorded tokens</text>
-<text x="270" y="101" font-size="33" fill="#eeeeff" font-weight="600" text-anchor="start" >612.1M</text>
+<text x="270" y="101" font-size="33" fill="#eeeeff" font-weight="600" text-anchor="start" >618.49M</text>
 <text x="270" y="122" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >last 7 days</text>
-<text x="22" y="159" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >137 active days · peak 8.05B tokens</text>
+<text x="22" y="159" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >138 active days · peak 8.05B tokens</text>
 <text x="22" y="181" font-size="10" fill="#9199aa" font-weight="400" text-anchor="start" letter-spacing="1">LATEST 13 WEEKS</text>
 <g transform="translate(0 107)">
 <g class="tower" data-date="2026-09-06" data-state="recorded"><title>2026-09-06: 221,252,852 recorded tokens</title>
@@ -457,8 +457,10 @@
 <polygon points="318.00,312.87 336.00,302.48 336.00,353.81 318.00,364.20" fill="#183a4a" />
 <polygon points="300.00,302.48 318.00,292.08 336.00,302.48 318.00,312.87" fill="#235369" />
 </g>
-<g data-date="2026-12-04" data-state="missing"><title>2026-12-04: not yet returned</title>
-<polygon points="280.00,365.36 298.00,354.97 316.00,365.36 298.00,375.75" fill="#081322" stroke="#1e3349" stroke-width=".55" stroke-dasharray="1.7 2"/>
+<g class="tower" data-date="2026-12-04" data-state="recorded"><title>2026-12-04: 76,711,001 recorded tokens</title>
+<polygon points="280.00,319.58 298.00,329.97 298.00,375.75 280.00,365.36" fill="#1d4558" />
+<polygon points="298.00,329.97 316.00,319.58 316.00,365.36 298.00,375.75" fill="#183a4a" />
+<polygon points="280.00,319.58 298.00,309.19 316.00,319.58 298.00,329.97" fill="#235369" />
 </g>
 <g data-date="2026-12-05" data-state="missing"><title>2026-12-05: not yet returned</title>
 <polygon points="260.00,376.91 278.00,366.51 296.00,376.91 278.00,387.30" fill="#081322" stroke="#1e3349" stroke-width=".55" stroke-dasharray="1.7 2"/>
