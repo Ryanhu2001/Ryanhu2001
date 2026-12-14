@@ -1,471 +1,459 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="610" viewBox="0 0 480 610" role="img" aria-labelledby="title desc">
 <title id="title">Ryan — Codex NightView, mint edition</title>
-<desc id="desc">71,912,165,764 Codex tokens from Token Monitor across 146 completed dates, 2026-07-20 to 2026-12-12. Cache and reasoning are included once in the exported total. A 13-week isometric calendar adapted from GitHub Profile 3D Contrib NightView. Heights are logarithmic. Missing dates are unknown, not zero. All-device coverage is not established.</desc>
+<desc id="desc">72,040,724,512 Codex tokens from Token Monitor across 147 completed dates, 2026-07-20 to 2026-12-13. Cache and reasoning are included once in the exported total. A 13-week isometric calendar adapted from GitHub Profile 3D Contrib NightView. Heights are logarithmic. Missing dates are unknown, not zero. All-device coverage is not established.</desc>
 <style>text{font-family:Ubuntu,Helvetica,Arial,sans-serif}.tower{transform-box:fill-box;transform-origin:center bottom;animation:grow 2.2s ease-out both}@keyframes grow{from{transform:scaleY(.025)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.tower{animation:none}}</style>
 <rect width="480" height="610" fill="#00000f"/>
 <text x="22" y="32" font-size="15" fill="#a6e3df" font-weight="600" text-anchor="start" letter-spacing="1">CODEX · NIGHT VIEW</text>
-<text x="22" y="55" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >Jul 20 — Dec 12, 2026</text>
-<text x="22" y="101" font-size="33" fill="#a6e3df" font-weight="600" text-anchor="start" >71.91B</text>
+<text x="22" y="55" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >Jul 20 — Dec 13, 2026</text>
+<text x="22" y="101" font-size="33" fill="#a6e3df" font-weight="600" text-anchor="start" >72.04B</text>
 <text x="22" y="122" font-size="12" fill="#eeeeff" font-weight="400" text-anchor="start" >recorded tokens</text>
-<text x="270" y="101" font-size="33" fill="#eeeeff" font-weight="600" text-anchor="start" >631.06M</text>
+<text x="270" y="101" font-size="33" fill="#eeeeff" font-weight="600" text-anchor="start" >730.33M</text>
 <text x="270" y="122" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >last 7 days</text>
-<text x="22" y="159" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >146 active days · peak 8.05B tokens</text>
+<text x="22" y="159" font-size="12" fill="#9199aa" font-weight="400" text-anchor="start" >147 active days · peak 8.05B tokens</text>
 <text x="22" y="181" font-size="10" fill="#9199aa" font-weight="400" text-anchor="start" letter-spacing="1">LATEST 13 WEEKS</text>
 <g transform="translate(0 107)">
-<g class="tower" data-date="2026-09-13" data-state="recorded"><title>2026-09-13: 91,196,990 recorded tokens</title>
-<polygon points="140.00,119.34 158.00,129.74 158.00,179.45 140.00,169.06" fill="#1d4558" />
-<polygon points="158.00,129.74 176.00,119.34 176.00,169.06 158.00,179.45" fill="#183a4a" />
-<polygon points="140.00,119.34 158.00,108.95 176.00,119.34 158.00,129.74" fill="#235369" />
-</g>
-<g class="tower" data-date="2026-09-14" data-state="recorded"><title>2026-09-14: 91,095,526 recorded tokens</title>
-<polygon points="120.00,130.92 138.00,141.31 138.00,191.00 120.00,180.61" fill="#1d4558" />
-<polygon points="138.00,141.31 156.00,130.92 156.00,180.61 138.00,191.00" fill="#183a4a" />
-<polygon points="120.00,130.92 138.00,120.52 156.00,130.92 138.00,141.31" fill="#235369" />
-</g>
-<g class="tower" data-date="2026-09-15" data-state="recorded"><title>2026-09-15: 58,438,254 recorded tokens</title>
-<polygon points="100.00,152.28 118.00,162.67 118.00,202.55 100.00,192.15" fill="#1d4558" />
-<polygon points="118.00,162.67 136.00,152.28 136.00,192.15 118.00,202.55" fill="#183a4a" />
-<polygon points="100.00,152.28 118.00,141.88 136.00,152.28 118.00,162.67" fill="#235369" />
-</g>
-<g class="tower" data-date="2026-09-16" data-state="recorded"><title>2026-09-16: 288,833,338 recorded tokens</title>
-<polygon points="80.00,125.19 98.00,135.58 98.00,214.09 80.00,203.70" fill="#1d4558" />
-<polygon points="98.00,135.58 116.00,125.19 116.00,203.70 98.00,214.09" fill="#183a4a" />
-<polygon points="80.00,125.19 98.00,114.80 116.00,125.19 98.00,135.58" fill="#235369" />
-</g>
-<g class="tower" data-date="2026-09-17" data-state="recorded"><title>2026-09-17: 190,496,261 recorded tokens</title>
-<polygon points="60.00,147.54 78.00,157.93 78.00,225.64 60.00,215.25" fill="#1d4558" />
-<polygon points="78.00,157.93 96.00,147.54 96.00,215.25 78.00,225.64" fill="#183a4a" />
-<polygon points="60.00,147.54 78.00,137.15 96.00,147.54 78.00,157.93" fill="#235369" />
-</g>
-<g class="tower" data-date="2026-09-18" data-state="recorded"><title>2026-09-18: 243,504,363 recorded tokens</title>
-<polygon points="40.00,152.76 58.00,163.15 58.00,237.19 40.00,226.79" fill="#1d4558" />
-<polygon points="58.00,163.15 76.00,152.76 76.00,226.79 58.00,237.19" fill="#183a4a" />
-<polygon points="40.00,152.76 58.00,142.36 76.00,152.76 58.00,163.15" fill="#235369" />
-</g>
-<g class="tower" data-date="2026-09-19" data-state="recorded"><title>2026-09-19: 88,351,350 recorded tokens</title>
-<polygon points="20.00,189.36 38.00,199.75 38.00,248.73 20.00,238.34" fill="#1d4558" />
-<polygon points="38.00,199.75 56.00,189.36 56.00,238.34 38.00,248.73" fill="#183a4a" />
-<polygon points="20.00,189.36 38.00,178.96 56.00,189.36 38.00,199.75" fill="#235369" />
-</g>
 <g class="tower" data-date="2026-09-20" data-state="recorded"><title>2026-09-20: 3,383,444 recorded tokens</title>
-<polygon points="160.00,174.85 178.00,185.24 178.00,191.00 160.00,180.61" fill="#1d4558" />
-<polygon points="178.00,185.24 196.00,174.85 196.00,180.61 178.00,191.00" fill="#183a4a" />
-<polygon points="160.00,174.85 178.00,164.46 196.00,174.85 178.00,185.24" fill="#235369" />
+<polygon points="140.00,163.30 158.00,173.69 158.00,179.45 140.00,169.06" fill="#1d4558" />
+<polygon points="158.00,173.69 176.00,163.30 176.00,169.06 158.00,179.45" fill="#183a4a" />
+<polygon points="140.00,163.30 158.00,152.91 176.00,163.30 158.00,173.69" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-09-21" data-state="recorded"><title>2026-09-21: 143,719,807 recorded tokens</title>
-<polygon points="140.00,131.53 158.00,141.92 158.00,202.55 140.00,192.15" fill="#1d4558" />
-<polygon points="158.00,141.92 176.00,131.53 176.00,192.15 158.00,202.55" fill="#183a4a" />
-<polygon points="140.00,131.53 158.00,121.14 176.00,131.53 158.00,141.92" fill="#235369" />
+<polygon points="120.00,119.99 138.00,130.38 138.00,191.00 120.00,180.61" fill="#1d4558" />
+<polygon points="138.00,130.38 156.00,119.99 156.00,180.61 138.00,191.00" fill="#183a4a" />
+<polygon points="120.00,119.99 138.00,109.59 156.00,119.99 138.00,130.38" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-09-22" data-state="recorded"><title>2026-09-22: 484,018,324 recorded tokens</title>
-<polygon points="120.00,111.38 138.00,121.77 138.00,214.09 120.00,203.70" fill="#1d4558" />
-<polygon points="138.00,121.77 156.00,111.38 156.00,203.70 138.00,214.09" fill="#183a4a" />
-<polygon points="120.00,111.38 138.00,100.99 156.00,111.38 138.00,121.77" fill="#235369" />
+<polygon points="100.00,99.83 118.00,110.22 118.00,202.55 100.00,192.15" fill="#1d4558" />
+<polygon points="118.00,110.22 136.00,99.83 136.00,192.15 118.00,202.55" fill="#183a4a" />
+<polygon points="100.00,99.83 118.00,89.44 136.00,99.83 118.00,110.22" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-09-23" data-state="recorded"><title>2026-09-23: 1,965,826,765 recorded tokens</title>
-<polygon points="100.00,84.27 118.00,94.66 118.00,225.64 100.00,215.25" fill="#2d6775" />
-<polygon points="118.00,94.66 136.00,84.27 136.00,215.25 118.00,225.64" fill="#265662" />
-<polygon points="100.00,84.27 118.00,73.88 136.00,84.27 118.00,94.66" fill="#367b8c" />
+<polygon points="80.00,72.72 98.00,83.12 98.00,214.09 80.00,203.70" fill="#2d6775" />
+<polygon points="98.00,83.12 116.00,72.72 116.00,203.70 98.00,214.09" fill="#265662" />
+<polygon points="80.00,72.72 98.00,62.33 116.00,72.72 98.00,83.12" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-09-24" data-state="recorded"><title>2026-09-24: 295,603,100 recorded tokens</title>
-<polygon points="80.00,147.67 98.00,158.06 98.00,237.19 80.00,226.79" fill="#1d4558" />
-<polygon points="98.00,158.06 116.00,147.67 116.00,226.79 98.00,237.19" fill="#183a4a" />
-<polygon points="80.00,147.67 98.00,137.28 116.00,147.67 98.00,158.06" fill="#235369" />
+<polygon points="60.00,136.12 78.00,146.52 78.00,225.64 60.00,215.25" fill="#1d4558" />
+<polygon points="78.00,146.52 96.00,136.12 96.00,215.25 78.00,225.64" fill="#183a4a" />
+<polygon points="60.00,136.12 78.00,125.73 96.00,136.12 78.00,146.52" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-09-25" data-state="recorded"><title>2026-09-25: 216,420,451 recorded tokens</title>
-<polygon points="60.00,167.36 78.00,177.75 78.00,248.73 60.00,238.34" fill="#1d4558" />
-<polygon points="78.00,177.75 96.00,167.36 96.00,238.34 78.00,248.73" fill="#183a4a" />
-<polygon points="60.00,167.36 78.00,156.97 96.00,167.36 78.00,177.75" fill="#235369" />
+<polygon points="40.00,155.81 58.00,166.21 58.00,237.19 40.00,226.79" fill="#1d4558" />
+<polygon points="58.00,166.21 76.00,155.81 76.00,226.79 58.00,237.19" fill="#183a4a" />
+<polygon points="40.00,155.81 58.00,145.42 76.00,155.81 58.00,166.21" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-09-26" data-state="recorded"><title>2026-09-26: 1,367,813,719 recorded tokens</title>
-<polygon points="40.00,129.01 58.00,139.41 58.00,260.28 40.00,249.89" fill="#2d6775" />
-<polygon points="58.00,139.41 76.00,129.01 76.00,249.89 58.00,260.28" fill="#265662" />
-<polygon points="40.00,129.01 58.00,118.62 76.00,129.01 58.00,139.41" fill="#367b8c" />
+<polygon points="20.00,117.47 38.00,127.86 38.00,248.73 20.00,238.34" fill="#2d6775" />
+<polygon points="38.00,127.86 56.00,117.47 56.00,238.34 38.00,248.73" fill="#265662" />
+<polygon points="20.00,117.47 38.00,107.07 56.00,117.47 38.00,127.86" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-09-27" data-state="recorded"><title>2026-09-27: 601,542,218 recorded tokens</title>
-<polygon points="180.00,93.92 198.00,104.32 198.00,202.55 180.00,192.15" fill="#2d6775" />
-<polygon points="198.00,104.32 216.00,93.92 216.00,192.15 198.00,202.55" fill="#265662" />
-<polygon points="180.00,93.92 198.00,83.53 216.00,93.92 198.00,104.32" fill="#367b8c" />
+<polygon points="160.00,82.38 178.00,92.77 178.00,191.00 160.00,180.61" fill="#2d6775" />
+<polygon points="178.00,92.77 196.00,82.38 196.00,180.61 178.00,191.00" fill="#265662" />
+<polygon points="160.00,82.38 178.00,71.98 196.00,82.38 178.00,92.77" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-09-28" data-state="recorded"><title>2026-09-28: 112,602,011 recorded tokens</title>
-<polygon points="160.00,149.02 178.00,159.41 178.00,214.09 160.00,203.70" fill="#1d4558" />
-<polygon points="178.00,159.41 196.00,149.02 196.00,203.70 178.00,214.09" fill="#183a4a" />
-<polygon points="160.00,149.02 178.00,138.63 196.00,149.02 178.00,159.41" fill="#235369" />
+<polygon points="140.00,137.47 158.00,147.87 158.00,202.55 140.00,192.15" fill="#1d4558" />
+<polygon points="158.00,147.87 176.00,137.47 176.00,192.15 158.00,202.55" fill="#183a4a" />
+<polygon points="140.00,137.47 158.00,127.08 176.00,137.47 158.00,147.87" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-09-29" data-state="recorded"><title>2026-09-29: 16,829,357 recorded tokens</title>
-<polygon points="140.00,196.68 158.00,207.08 158.00,225.64 140.00,215.25" fill="#1d4558" />
-<polygon points="158.00,207.08 176.00,196.68 176.00,215.25 158.00,225.64" fill="#183a4a" />
-<polygon points="140.00,196.68 158.00,186.29 176.00,196.68 158.00,207.08" fill="#235369" />
+<polygon points="120.00,185.14 138.00,195.53 138.00,214.09 120.00,203.70" fill="#1d4558" />
+<polygon points="138.00,195.53 156.00,185.14 156.00,203.70 138.00,214.09" fill="#183a4a" />
+<polygon points="120.00,185.14 138.00,174.74 156.00,185.14 138.00,195.53" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-09-30" data-state="recorded"><title>2026-09-30: 37,067,039 recorded tokens</title>
-<polygon points="120.00,195.88 138.00,206.28 138.00,237.19 120.00,226.79" fill="#1d4558" />
-<polygon points="138.00,206.28 156.00,195.88 156.00,226.79 138.00,237.19" fill="#183a4a" />
-<polygon points="120.00,195.88 138.00,185.49 156.00,195.88 138.00,206.28" fill="#235369" />
+<polygon points="100.00,184.34 118.00,194.73 118.00,225.64 100.00,215.25" fill="#1d4558" />
+<polygon points="118.00,194.73 136.00,184.34 136.00,215.25 118.00,225.64" fill="#183a4a" />
+<polygon points="100.00,184.34 118.00,173.95 136.00,184.34 118.00,194.73" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-01" data-state="recorded"><title>2026-10-01: 4,041,939 recorded tokens</title>
-<polygon points="100.00,231.80 118.00,242.19 118.00,248.73 100.00,238.34" fill="#1d4558" />
-<polygon points="118.00,242.19 136.00,231.80 136.00,238.34 118.00,248.73" fill="#183a4a" />
-<polygon points="100.00,231.80 118.00,221.41 136.00,231.80 118.00,242.19" fill="#235369" />
+<polygon points="80.00,220.25 98.00,230.65 98.00,237.19 80.00,226.79" fill="#1d4558" />
+<polygon points="98.00,230.65 116.00,220.25 116.00,226.79 98.00,237.19" fill="#183a4a" />
+<polygon points="80.00,220.25 98.00,209.86 116.00,220.25 98.00,230.65" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-02" data-state="recorded"><title>2026-10-02: 564,721 recorded tokens</title>
-<polygon points="80.00,247.75 98.00,258.14 98.00,260.28 80.00,249.89" fill="#1d4558" />
-<polygon points="98.00,258.14 116.00,247.75 116.00,249.89 98.00,260.28" fill="#183a4a" />
-<polygon points="80.00,247.75 98.00,237.36 116.00,247.75 98.00,258.14" fill="#235369" />
+<polygon points="60.00,236.20 78.00,246.60 78.00,248.73 60.00,238.34" fill="#1d4558" />
+<polygon points="78.00,246.60 96.00,236.20 96.00,238.34 78.00,248.73" fill="#183a4a" />
+<polygon points="60.00,236.20 78.00,225.81 96.00,236.20 78.00,246.60" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-03" data-state="recorded"><title>2026-10-03: 266,956 recorded tokens</title>
-<polygon points="60.00,259.71 78.00,270.10 78.00,271.83 60.00,261.44" fill="#1d4558" />
-<polygon points="78.00,270.10 96.00,259.71 96.00,261.44 78.00,271.83" fill="#183a4a" />
-<polygon points="60.00,259.71 78.00,249.32 96.00,259.71 78.00,270.10" fill="#235369" />
+<polygon points="40.00,248.16 58.00,258.56 58.00,260.28 40.00,249.89" fill="#1d4558" />
+<polygon points="58.00,258.56 76.00,248.16 76.00,249.89 58.00,260.28" fill="#183a4a" />
+<polygon points="40.00,248.16 58.00,237.77 76.00,248.16 58.00,258.56" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-04" data-state="recorded"><title>2026-10-04: 15,907,776 recorded tokens</title>
-<polygon points="200.00,185.85 218.00,196.24 218.00,214.09 200.00,203.70" fill="#1d4558" />
-<polygon points="218.00,196.24 236.00,185.85 236.00,203.70 218.00,214.09" fill="#183a4a" />
-<polygon points="200.00,185.85 218.00,175.46 236.00,185.85 218.00,196.24" fill="#235369" />
+<polygon points="180.00,174.30 198.00,184.70 198.00,202.55 180.00,192.15" fill="#1d4558" />
+<polygon points="198.00,184.70 216.00,174.30 216.00,192.15 198.00,202.55" fill="#183a4a" />
+<polygon points="180.00,174.30 198.00,163.91 216.00,174.30 198.00,184.70" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-05" data-state="recorded"><title>2026-10-05: 304,742,562 recorded tokens</title>
-<polygon points="180.00,135.32 198.00,145.71 198.00,225.64 180.00,215.25" fill="#1d4558" />
-<polygon points="198.00,145.71 216.00,135.32 216.00,215.25 198.00,225.64" fill="#183a4a" />
-<polygon points="180.00,135.32 198.00,124.93 216.00,135.32 198.00,145.71" fill="#235369" />
+<polygon points="160.00,123.77 178.00,134.16 178.00,214.09 160.00,203.70" fill="#1d4558" />
+<polygon points="178.00,134.16 196.00,123.77 196.00,203.70 178.00,214.09" fill="#183a4a" />
+<polygon points="160.00,123.77 178.00,113.38 196.00,123.77 178.00,134.16" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-06" data-state="recorded"><title>2026-10-06: 210,309,041 recorded tokens</title>
-<polygon points="160.00,156.55 178.00,166.94 178.00,237.19 160.00,226.79" fill="#1d4558" />
-<polygon points="178.00,166.94 196.00,156.55 196.00,226.79 178.00,237.19" fill="#183a4a" />
-<polygon points="160.00,156.55 178.00,146.16 196.00,156.55 178.00,166.94" fill="#235369" />
+<polygon points="140.00,145.01 158.00,155.40 158.00,225.64 140.00,215.25" fill="#1d4558" />
+<polygon points="158.00,155.40 176.00,145.01 176.00,215.25 158.00,225.64" fill="#183a4a" />
+<polygon points="140.00,145.01 158.00,134.61 176.00,145.01 158.00,155.40" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-07" data-state="recorded"><title>2026-10-07: 4,117,835 recorded tokens</title>
-<polygon points="140.00,231.71 158.00,242.10 158.00,248.73 140.00,238.34" fill="#1d4558" />
-<polygon points="158.00,242.10 176.00,231.71 176.00,238.34 158.00,248.73" fill="#183a4a" />
-<polygon points="140.00,231.71 158.00,221.32 176.00,231.71 158.00,242.10" fill="#235369" />
+<polygon points="120.00,220.16 138.00,230.56 138.00,237.19 120.00,226.79" fill="#1d4558" />
+<polygon points="138.00,230.56 156.00,220.16 156.00,226.79 138.00,237.19" fill="#183a4a" />
+<polygon points="120.00,220.16 138.00,209.77 156.00,220.16 138.00,230.56" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-08" data-state="recorded"><title>2026-10-08: 208,888,257 recorded tokens</title>
-<polygon points="120.00,179.82 138.00,190.21 138.00,260.28 120.00,249.89" fill="#1d4558" />
-<polygon points="138.00,190.21 156.00,179.82 156.00,249.89 138.00,260.28" fill="#183a4a" />
-<polygon points="120.00,179.82 138.00,169.43 156.00,179.82 138.00,190.21" fill="#235369" />
+<polygon points="100.00,168.27 118.00,178.67 118.00,248.73 100.00,238.34" fill="#1d4558" />
+<polygon points="118.00,178.67 136.00,168.27 136.00,238.34 118.00,248.73" fill="#183a4a" />
+<polygon points="100.00,168.27 118.00,157.88 136.00,168.27 118.00,178.67" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-09" data-state="recorded"><title>2026-10-09: 229,891,280 recorded tokens</title>
-<polygon points="100.00,188.89 118.00,199.29 118.00,271.83 100.00,261.44" fill="#1d4558" />
-<polygon points="118.00,199.29 136.00,188.89 136.00,261.44 118.00,271.83" fill="#183a4a" />
-<polygon points="100.00,188.89 118.00,178.50 136.00,188.89 118.00,199.29" fill="#235369" />
+<polygon points="80.00,177.35 98.00,187.74 98.00,260.28 80.00,249.89" fill="#1d4558" />
+<polygon points="98.00,187.74 116.00,177.35 116.00,249.89 98.00,260.28" fill="#183a4a" />
+<polygon points="80.00,177.35 98.00,166.95 116.00,177.35 98.00,187.74" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-10" data-state="recorded"><title>2026-10-10: 8,048,971,253 recorded tokens</title>
-<polygon points="80.00,102.48 98.00,112.88 98.00,283.38 80.00,272.98" fill="#8bbebb" />
-<polygon points="98.00,112.88 116.00,102.48 116.00,272.98 98.00,283.38" fill="#749f9c" />
-<polygon points="80.00,102.48 98.00,92.09 116.00,102.48 98.00,112.88" fill="#a6e3df" />
+<polygon points="60.00,90.94 78.00,101.33 78.00,271.83 60.00,261.44" fill="#8bbebb" />
+<polygon points="78.00,101.33 96.00,90.94 96.00,261.44 78.00,271.83" fill="#749f9c" />
+<polygon points="60.00,90.94 78.00,80.54 96.00,90.94 78.00,101.33" fill="#a6e3df" />
 </g>
 <g class="tower" data-date="2026-10-11" data-state="recorded"><title>2026-10-11: 1,989,647,648 recorded tokens</title>
-<polygon points="220.00,83.94 238.00,94.33 238.00,225.64 220.00,215.25" fill="#2d6775" />
-<polygon points="238.00,94.33 256.00,83.94 256.00,215.25 238.00,225.64" fill="#265662" />
-<polygon points="220.00,83.94 238.00,73.54 256.00,83.94 238.00,94.33" fill="#367b8c" />
+<polygon points="200.00,72.39 218.00,82.78 218.00,214.09 200.00,203.70" fill="#2d6775" />
+<polygon points="218.00,82.78 236.00,72.39 236.00,203.70 218.00,214.09" fill="#265662" />
+<polygon points="200.00,72.39 218.00,62.00 236.00,72.39 218.00,82.78" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-12" data-state="recorded"><title>2026-10-12: 1,110,241,679 recorded tokens</title>
-<polygon points="200.00,111.71 218.00,122.10 218.00,237.19 200.00,226.79" fill="#2d6775" />
-<polygon points="218.00,122.10 236.00,111.71 236.00,226.79 218.00,237.19" fill="#265662" />
-<polygon points="200.00,111.71 218.00,101.31 236.00,111.71 218.00,122.10" fill="#367b8c" />
+<polygon points="180.00,100.16 198.00,110.55 198.00,225.64 180.00,215.25" fill="#2d6775" />
+<polygon points="198.00,110.55 216.00,100.16 216.00,215.25 198.00,225.64" fill="#265662" />
+<polygon points="180.00,100.16 198.00,89.77 216.00,100.16 198.00,110.55" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-13" data-state="recorded"><title>2026-10-13: 4,515,642,981 recorded tokens</title>
-<polygon points="180.00,84.08 198.00,94.47 198.00,248.73 180.00,238.34" fill="#549298" />
-<polygon points="198.00,94.47 216.00,84.08 216.00,238.34 198.00,248.73" fill="#467a7f" />
-<polygon points="180.00,84.08 198.00,73.69 216.00,84.08 198.00,94.47" fill="#64afb6" />
+<polygon points="160.00,72.53 178.00,82.93 178.00,237.19 160.00,226.79" fill="#549298" />
+<polygon points="178.00,82.93 196.00,72.53 196.00,226.79 178.00,237.19" fill="#467a7f" />
+<polygon points="160.00,72.53 178.00,62.14 196.00,72.53 178.00,82.93" fill="#64afb6" />
 </g>
 <g class="tower" data-date="2026-10-14" data-state="recorded"><title>2026-10-14: 4,035,825,883 recorded tokens</title>
-<polygon points="160.00,98.78 178.00,109.17 178.00,260.28 160.00,249.89" fill="#549298" />
-<polygon points="178.00,109.17 196.00,98.78 196.00,249.89 178.00,260.28" fill="#467a7f" />
-<polygon points="160.00,98.78 178.00,88.39 196.00,98.78 178.00,109.17" fill="#64afb6" />
+<polygon points="140.00,87.23 158.00,97.63 158.00,248.73 140.00,238.34" fill="#549298" />
+<polygon points="158.00,97.63 176.00,87.23 176.00,238.34 158.00,248.73" fill="#467a7f" />
+<polygon points="140.00,87.23 158.00,76.84 176.00,87.23 158.00,97.63" fill="#64afb6" />
 </g>
 <g class="tower" data-date="2026-10-15" data-state="recorded"><title>2026-10-15: 6,394,998,685 recorded tokens</title>
-<polygon points="140.00,97.40 158.00,107.79 158.00,271.83 140.00,261.44" fill="#8bbebb" />
-<polygon points="158.00,107.79 176.00,97.40 176.00,261.44 158.00,271.83" fill="#749f9c" />
-<polygon points="140.00,97.40 158.00,87.01 176.00,97.40 158.00,107.79" fill="#a6e3df" />
+<polygon points="120.00,85.86 138.00,96.25 138.00,260.28 120.00,249.89" fill="#8bbebb" />
+<polygon points="138.00,96.25 156.00,85.86 156.00,249.89 138.00,260.28" fill="#749f9c" />
+<polygon points="120.00,85.86 138.00,75.46 156.00,85.86 138.00,96.25" fill="#a6e3df" />
 </g>
 <g class="tower" data-date="2026-10-16" data-state="recorded"><title>2026-10-16: 4,068,196,280 recorded tokens</title>
-<polygon points="120.00,121.65 138.00,132.04 138.00,283.38 120.00,272.98" fill="#549298" />
-<polygon points="138.00,132.04 156.00,121.65 156.00,272.98 138.00,283.38" fill="#467a7f" />
-<polygon points="120.00,121.65 138.00,111.26 156.00,121.65 138.00,132.04" fill="#64afb6" />
+<polygon points="100.00,110.10 118.00,120.50 118.00,271.83 100.00,261.44" fill="#549298" />
+<polygon points="118.00,120.50 136.00,110.10 136.00,261.44 118.00,271.83" fill="#467a7f" />
+<polygon points="100.00,110.10 118.00,99.71 136.00,110.10 118.00,120.50" fill="#64afb6" />
 </g>
 <g class="tower" data-date="2026-10-17" data-state="recorded"><title>2026-10-17: 3,482,405,834 recorded tokens</title>
-<polygon points="100.00,137.56 118.00,147.95 118.00,294.92 100.00,284.53" fill="#549298" />
-<polygon points="118.00,147.95 136.00,137.56 136.00,284.53 118.00,294.92" fill="#467a7f" />
-<polygon points="100.00,137.56 118.00,127.17 136.00,137.56 118.00,147.95" fill="#64afb6" />
+<polygon points="80.00,126.01 98.00,136.40 98.00,283.38 80.00,272.98" fill="#549298" />
+<polygon points="98.00,136.40 116.00,126.01 116.00,272.98 98.00,283.38" fill="#467a7f" />
+<polygon points="80.00,126.01 98.00,115.62 116.00,126.01 98.00,136.40" fill="#64afb6" />
 </g>
 <g class="tower" data-date="2026-10-18" data-state="recorded"><title>2026-10-18: 3,220,114,738 recorded tokens</title>
-<polygon points="240.00,82.02 258.00,92.41 258.00,237.19 240.00,226.79" fill="#549298" />
-<polygon points="258.00,92.41 276.00,82.02 276.00,226.79 258.00,237.19" fill="#467a7f" />
-<polygon points="240.00,82.02 258.00,71.62 276.00,82.02 258.00,92.41" fill="#64afb6" />
+<polygon points="220.00,70.47 238.00,80.86 238.00,225.64 220.00,215.25" fill="#549298" />
+<polygon points="238.00,80.86 256.00,70.47 256.00,215.25 238.00,225.64" fill="#467a7f" />
+<polygon points="220.00,70.47 238.00,60.08 256.00,70.47 238.00,80.86" fill="#64afb6" />
 </g>
 <g class="tower" data-date="2026-10-19" data-state="recorded"><title>2026-10-19: 1,228,235,819 recorded tokens</title>
-<polygon points="220.00,120.45 238.00,130.85 238.00,248.73 220.00,238.34" fill="#2d6775" />
-<polygon points="238.00,130.85 256.00,120.45 256.00,238.34 238.00,248.73" fill="#265662" />
-<polygon points="220.00,120.45 238.00,110.06 256.00,120.45 238.00,130.85" fill="#367b8c" />
+<polygon points="200.00,108.91 218.00,119.30 218.00,237.19 200.00,226.79" fill="#2d6775" />
+<polygon points="218.00,119.30 236.00,108.91 236.00,226.79 218.00,237.19" fill="#265662" />
+<polygon points="200.00,108.91 218.00,98.52 236.00,108.91 218.00,119.30" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-20" data-state="recorded"><title>2026-10-20: 1,959,591,659 recorded tokens</title>
-<polygon points="200.00,119.00 218.00,129.39 218.00,260.28 200.00,249.89" fill="#2d6775" />
-<polygon points="218.00,129.39 236.00,119.00 236.00,249.89 218.00,260.28" fill="#265662" />
-<polygon points="200.00,119.00 218.00,108.61 236.00,119.00 218.00,129.39" fill="#367b8c" />
+<polygon points="180.00,107.45 198.00,117.85 198.00,248.73 180.00,238.34" fill="#2d6775" />
+<polygon points="198.00,117.85 216.00,107.45 216.00,238.34 198.00,248.73" fill="#265662" />
+<polygon points="180.00,107.45 198.00,97.06 216.00,107.45 198.00,117.85" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-21" data-state="recorded"><title>2026-10-21: 1,665,682,580 recorded tokens</title>
-<polygon points="180.00,135.08 198.00,145.47 198.00,271.83 180.00,261.44" fill="#2d6775" />
-<polygon points="198.00,145.47 216.00,135.08 216.00,261.44 198.00,271.83" fill="#265662" />
-<polygon points="180.00,135.08 198.00,124.69 216.00,135.08 198.00,145.47" fill="#367b8c" />
+<polygon points="160.00,123.53 178.00,133.92 178.00,260.28 160.00,249.89" fill="#2d6775" />
+<polygon points="178.00,133.92 196.00,123.53 196.00,249.89 178.00,260.28" fill="#265662" />
+<polygon points="160.00,123.53 178.00,113.14 196.00,123.53 178.00,133.92" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-22" data-state="recorded"><title>2026-10-22: 1,745,559,957 recorded tokens</title>
-<polygon points="160.00,145.32 178.00,155.71 178.00,283.38 160.00,272.98" fill="#2d6775" />
-<polygon points="178.00,155.71 196.00,145.32 196.00,272.98 178.00,283.38" fill="#265662" />
-<polygon points="160.00,145.32 178.00,134.93 196.00,145.32 178.00,155.71" fill="#367b8c" />
+<polygon points="140.00,133.77 158.00,144.17 158.00,271.83 140.00,261.44" fill="#2d6775" />
+<polygon points="158.00,144.17 176.00,133.77 176.00,261.44 158.00,271.83" fill="#265662" />
+<polygon points="140.00,133.77 158.00,123.38 176.00,133.77 158.00,144.17" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-23" data-state="recorded"><title>2026-10-23: 1,392,172,832 recorded tokens</title>
-<polygon points="140.00,163.16 158.00,173.56 158.00,294.92 140.00,284.53" fill="#2d6775" />
-<polygon points="158.00,173.56 176.00,163.16 176.00,284.53 158.00,294.92" fill="#265662" />
-<polygon points="140.00,163.16 158.00,152.77 176.00,163.16 158.00,173.56" fill="#367b8c" />
+<polygon points="120.00,151.62 138.00,162.01 138.00,283.38 120.00,272.98" fill="#2d6775" />
+<polygon points="138.00,162.01 156.00,151.62 156.00,272.98 138.00,283.38" fill="#265662" />
+<polygon points="120.00,151.62 138.00,141.22 156.00,151.62 138.00,162.01" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-24" data-state="recorded"><title>2026-10-24: 328,903,939 recorded tokens</title>
-<polygon points="120.00,214.12 138.00,224.52 138.00,306.47 120.00,296.08" fill="#1d4558" />
-<polygon points="138.00,224.52 156.00,214.12 156.00,296.08 138.00,306.47" fill="#183a4a" />
-<polygon points="120.00,214.12 138.00,203.73 156.00,214.12 138.00,224.52" fill="#235369" />
+<polygon points="100.00,202.58 118.00,212.97 118.00,294.92 100.00,284.53" fill="#1d4558" />
+<polygon points="118.00,212.97 136.00,202.58 136.00,284.53 118.00,294.92" fill="#183a4a" />
+<polygon points="100.00,202.58 118.00,192.19 136.00,202.58 118.00,212.97" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-25" data-state="recorded"><title>2026-10-25: 1,068,444,796 recorded tokens</title>
-<polygon points="260.00,124.32 278.00,134.71 278.00,248.73 260.00,238.34" fill="#2d6775" />
-<polygon points="278.00,134.71 296.00,124.32 296.00,238.34 278.00,248.73" fill="#265662" />
-<polygon points="260.00,124.32 278.00,113.92 296.00,124.32 278.00,134.71" fill="#367b8c" />
+<polygon points="240.00,112.77 258.00,123.16 258.00,237.19 240.00,226.79" fill="#2d6775" />
+<polygon points="258.00,123.16 276.00,112.77 276.00,226.79 258.00,237.19" fill="#265662" />
+<polygon points="240.00,112.77 258.00,102.38 276.00,112.77 258.00,123.16" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-26" data-state="recorded"><title>2026-10-26: 510,272,404 recorded tokens</title>
-<polygon points="240.00,156.14 258.00,166.53 258.00,260.28 240.00,249.89" fill="#2d6775" />
-<polygon points="258.00,166.53 276.00,156.14 276.00,249.89 258.00,260.28" fill="#265662" />
-<polygon points="240.00,156.14 258.00,145.74 276.00,156.14 258.00,166.53" fill="#367b8c" />
+<polygon points="220.00,144.59 238.00,154.98 238.00,248.73 220.00,238.34" fill="#2d6775" />
+<polygon points="238.00,154.98 256.00,144.59 256.00,238.34 238.00,248.73" fill="#265662" />
+<polygon points="220.00,144.59 238.00,134.20 256.00,144.59 238.00,154.98" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-27" data-state="recorded"><title>2026-10-27: 1,400,913,572 recorded tokens</title>
-<polygon points="220.00,139.90 238.00,150.29 238.00,271.83 220.00,261.44" fill="#2d6775" />
-<polygon points="238.00,150.29 256.00,139.90 256.00,261.44 238.00,271.83" fill="#265662" />
-<polygon points="220.00,139.90 238.00,129.50 256.00,139.90 238.00,150.29" fill="#367b8c" />
+<polygon points="200.00,128.35 218.00,138.74 218.00,260.28 200.00,249.89" fill="#2d6775" />
+<polygon points="218.00,138.74 236.00,128.35 236.00,249.89 218.00,260.28" fill="#265662" />
+<polygon points="200.00,128.35 218.00,117.96 236.00,128.35 218.00,138.74" fill="#367b8c" />
 </g>
 <g class="tower" data-date="2026-10-28" data-state="recorded"><title>2026-10-28: 242,032,665 recorded tokens</title>
-<polygon points="200.00,199.10 218.00,209.49 218.00,283.38 200.00,272.98" fill="#1d4558" />
-<polygon points="218.00,209.49 236.00,199.10 236.00,272.98 218.00,283.38" fill="#183a4a" />
-<polygon points="200.00,199.10 218.00,188.71 236.00,199.10 218.00,209.49" fill="#235369" />
+<polygon points="180.00,187.56 198.00,197.95 198.00,271.83 180.00,261.44" fill="#1d4558" />
+<polygon points="198.00,197.95 216.00,187.56 216.00,261.44 198.00,271.83" fill="#183a4a" />
+<polygon points="180.00,187.56 198.00,177.16 216.00,187.56 198.00,197.95" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-29" data-state="recorded"><title>2026-10-29: 198,759,409 recorded tokens</title>
-<polygon points="180.00,215.74 198.00,226.13 198.00,294.92 180.00,284.53" fill="#1d4558" />
-<polygon points="198.00,226.13 216.00,215.74 216.00,284.53 198.00,294.92" fill="#183a4a" />
-<polygon points="180.00,215.74 198.00,205.35 216.00,215.74 198.00,226.13" fill="#235369" />
+<polygon points="160.00,204.19 178.00,214.58 178.00,283.38 160.00,272.98" fill="#1d4558" />
+<polygon points="178.00,214.58 196.00,204.19 196.00,272.98 178.00,283.38" fill="#183a4a" />
+<polygon points="160.00,204.19 178.00,193.80 196.00,204.19 178.00,214.58" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-30" data-state="recorded"><title>2026-10-30: 300,625,591 recorded tokens</title>
-<polygon points="160.00,216.51 178.00,226.90 178.00,306.47 160.00,296.08" fill="#1d4558" />
-<polygon points="178.00,226.90 196.00,216.51 196.00,296.08 178.00,306.47" fill="#183a4a" />
-<polygon points="160.00,216.51 178.00,206.12 196.00,216.51 178.00,226.90" fill="#235369" />
+<polygon points="140.00,204.96 158.00,215.35 158.00,294.92 140.00,284.53" fill="#1d4558" />
+<polygon points="158.00,215.35 176.00,204.96 176.00,284.53 158.00,294.92" fill="#183a4a" />
+<polygon points="140.00,204.96 158.00,194.57 176.00,204.96 158.00,215.35" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-10-31" data-state="recorded"><title>2026-10-31: 63,798,243 recorded tokens</title>
-<polygon points="140.00,265.88 158.00,276.28 158.00,318.02 140.00,307.62" fill="#1d4558" />
-<polygon points="158.00,276.28 176.00,265.88 176.00,307.62 158.00,318.02" fill="#183a4a" />
-<polygon points="140.00,265.88 158.00,255.49 176.00,265.88 158.00,276.28" fill="#235369" />
+<polygon points="120.00,254.34 138.00,264.73 138.00,306.47 120.00,296.08" fill="#1d4558" />
+<polygon points="138.00,264.73 156.00,254.34 156.00,296.08 138.00,306.47" fill="#183a4a" />
+<polygon points="120.00,254.34 138.00,243.94 156.00,254.34 138.00,264.73" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-01" data-state="recorded"><title>2026-11-01: 50,032,671 recorded tokens</title>
-<polygon points="280.00,213.21 298.00,223.60 298.00,260.28 280.00,249.89" fill="#1d4558" />
-<polygon points="298.00,223.60 316.00,213.21 316.00,249.89 298.00,260.28" fill="#183a4a" />
-<polygon points="280.00,213.21 298.00,202.81 316.00,213.21 298.00,223.60" fill="#235369" />
+<polygon points="260.00,201.66 278.00,212.05 278.00,248.73 260.00,238.34" fill="#1d4558" />
+<polygon points="278.00,212.05 296.00,201.66 296.00,238.34 278.00,248.73" fill="#183a4a" />
+<polygon points="260.00,201.66 278.00,191.27 296.00,201.66 278.00,212.05" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-02" data-state="recorded"><title>2026-11-02: 114,153,323 recorded tokens</title>
-<polygon points="260.00,206.43 278.00,216.82 278.00,271.83 260.00,261.44" fill="#1d4558" />
-<polygon points="278.00,216.82 296.00,206.43 296.00,261.44 278.00,271.83" fill="#183a4a" />
-<polygon points="260.00,206.43 278.00,196.04 296.00,206.43 278.00,216.82" fill="#235369" />
+<polygon points="240.00,194.88 258.00,205.27 258.00,260.28 240.00,249.89" fill="#1d4558" />
+<polygon points="258.00,205.27 276.00,194.88 276.00,249.89 258.00,260.28" fill="#183a4a" />
+<polygon points="240.00,194.88 258.00,184.49 276.00,194.88 258.00,205.27" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-03" data-state="recorded"><title>2026-11-03: 49,825,105 recorded tokens</title>
-<polygon points="240.00,236.38 258.00,246.78 258.00,283.38 240.00,272.98" fill="#1d4558" />
-<polygon points="258.00,246.78 276.00,236.38 276.00,272.98 258.00,283.38" fill="#183a4a" />
-<polygon points="240.00,236.38 258.00,225.99 276.00,236.38 258.00,246.78" fill="#235369" />
+<polygon points="220.00,224.84 238.00,235.23 238.00,271.83 220.00,261.44" fill="#1d4558" />
+<polygon points="238.00,235.23 256.00,224.84 256.00,261.44 238.00,271.83" fill="#183a4a" />
+<polygon points="220.00,224.84 238.00,214.45 256.00,224.84 238.00,235.23" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-04" data-state="recorded"><title>2026-11-04: 107,245,446 recorded tokens</title>
-<polygon points="220.00,231.01 238.00,241.41 238.00,294.92 220.00,284.53" fill="#1d4558" />
-<polygon points="238.00,241.41 256.00,231.01 256.00,284.53 238.00,294.92" fill="#183a4a" />
-<polygon points="220.00,231.01 238.00,220.62 256.00,231.01 238.00,241.41" fill="#235369" />
+<polygon points="200.00,219.47 218.00,229.86 218.00,283.38 200.00,272.98" fill="#1d4558" />
+<polygon points="218.00,229.86 236.00,219.47 236.00,272.98 218.00,283.38" fill="#183a4a" />
+<polygon points="200.00,219.47 218.00,209.07 236.00,219.47 218.00,229.86" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-05" data-state="recorded"><title>2026-11-05: 127,654,695 recorded tokens</title>
-<polygon points="200.00,238.37 218.00,248.76 218.00,306.47 200.00,296.08" fill="#1d4558" />
-<polygon points="218.00,248.76 236.00,238.37 236.00,296.08 218.00,306.47" fill="#183a4a" />
-<polygon points="200.00,238.37 218.00,227.97 236.00,238.37 218.00,248.76" fill="#235369" />
+<polygon points="180.00,226.82 198.00,237.21 198.00,294.92 180.00,284.53" fill="#1d4558" />
+<polygon points="198.00,237.21 216.00,226.82 216.00,284.53 198.00,294.92" fill="#183a4a" />
+<polygon points="180.00,226.82 198.00,216.43 216.00,226.82 198.00,237.21" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-06" data-state="recorded"><title>2026-11-06: 265,288,180 recorded tokens</title>
-<polygon points="180.00,231.35 198.00,241.74 198.00,318.02 180.00,307.62" fill="#1d4558" />
-<polygon points="198.00,241.74 216.00,231.35 216.00,307.62 198.00,318.02" fill="#183a4a" />
-<polygon points="180.00,231.35 198.00,220.95 216.00,231.35 198.00,241.74" fill="#235369" />
+<polygon points="160.00,219.80 178.00,230.19 178.00,306.47 160.00,296.08" fill="#1d4558" />
+<polygon points="178.00,230.19 196.00,219.80 196.00,296.08 178.00,306.47" fill="#183a4a" />
+<polygon points="160.00,219.80 178.00,209.41 196.00,219.80 178.00,230.19" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-07" data-state="recorded"><title>2026-11-07: 338,944,096 recorded tokens</title>
-<polygon points="160.00,236.42 178.00,246.81 178.00,329.56 160.00,319.17" fill="#1d4558" />
-<polygon points="178.00,246.81 196.00,236.42 196.00,319.17 178.00,329.56" fill="#183a4a" />
-<polygon points="160.00,236.42 178.00,226.03 196.00,236.42 178.00,246.81" fill="#235369" />
+<polygon points="140.00,224.87 158.00,235.26 158.00,318.02 140.00,307.62" fill="#1d4558" />
+<polygon points="158.00,235.26 176.00,224.87 176.00,307.62 158.00,318.02" fill="#183a4a" />
+<polygon points="140.00,224.87 158.00,214.48 176.00,224.87 158.00,235.26" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-08" data-state="recorded"><title>2026-11-08: 307,059,065 recorded tokens</title>
-<polygon points="300.00,181.31 318.00,191.70 318.00,271.83 300.00,261.44" fill="#1d4558" />
-<polygon points="318.00,191.70 336.00,181.31 336.00,261.44 318.00,271.83" fill="#183a4a" />
-<polygon points="300.00,181.31 318.00,170.91 336.00,181.31 318.00,191.70" fill="#235369" />
+<polygon points="280.00,169.76 298.00,180.15 298.00,260.28 280.00,249.89" fill="#1d4558" />
+<polygon points="298.00,180.15 316.00,169.76 316.00,249.89 298.00,260.28" fill="#183a4a" />
+<polygon points="280.00,169.76 298.00,159.37 316.00,169.76 298.00,180.15" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-09" data-state="recorded"><title>2026-11-09: 149,859,817 recorded tokens</title>
-<polygon points="280.00,211.32 298.00,221.72 298.00,283.38 280.00,272.98" fill="#1d4558" />
-<polygon points="298.00,221.72 316.00,211.32 316.00,272.98 298.00,283.38" fill="#183a4a" />
-<polygon points="280.00,211.32 298.00,200.93 316.00,211.32 298.00,221.72" fill="#235369" />
+<polygon points="260.00,199.78 278.00,210.17 278.00,271.83 260.00,261.44" fill="#1d4558" />
+<polygon points="278.00,210.17 296.00,199.78 296.00,261.44 278.00,271.83" fill="#183a4a" />
+<polygon points="260.00,199.78 278.00,189.38 296.00,199.78 278.00,210.17" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-10" data-state="recorded"><title>2026-11-10: 208,793,314 recorded tokens</title>
-<polygon points="260.00,214.47 278.00,224.87 278.00,294.92 260.00,284.53" fill="#1d4558" />
-<polygon points="278.00,224.87 296.00,214.47 296.00,284.53 278.00,294.92" fill="#183a4a" />
-<polygon points="260.00,214.47 278.00,204.08 296.00,214.47 278.00,224.87" fill="#235369" />
+<polygon points="240.00,202.93 258.00,213.32 258.00,283.38 240.00,272.98" fill="#1d4558" />
+<polygon points="258.00,213.32 276.00,202.93 276.00,272.98 258.00,283.38" fill="#183a4a" />
+<polygon points="240.00,202.93 258.00,192.53 276.00,202.93 258.00,213.32" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-11" data-state="recorded"><title>2026-11-11: 139,662,820 recorded tokens</title>
-<polygon points="240.00,236.16 258.00,246.55 258.00,306.47 240.00,296.08" fill="#1d4558" />
-<polygon points="258.00,246.55 276.00,236.16 276.00,296.08 258.00,306.47" fill="#183a4a" />
-<polygon points="240.00,236.16 258.00,225.77 276.00,236.16 258.00,246.55" fill="#235369" />
+<polygon points="220.00,224.62 238.00,235.01 238.00,294.92 220.00,284.53" fill="#1d4558" />
+<polygon points="238.00,235.01 256.00,224.62 256.00,284.53 238.00,294.92" fill="#183a4a" />
+<polygon points="220.00,224.62 238.00,214.22 256.00,224.62 238.00,235.01" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-12" data-state="recorded"><title>2026-11-12: 293,309,464 recorded tokens</title>
-<polygon points="220.00,228.71 238.00,239.10 238.00,318.02 220.00,307.62" fill="#1d4558" />
-<polygon points="238.00,239.10 256.00,228.71 256.00,307.62 238.00,318.02" fill="#183a4a" />
-<polygon points="220.00,228.71 238.00,218.31 256.00,228.71 238.00,239.10" fill="#235369" />
+<polygon points="200.00,217.16 218.00,227.55 218.00,306.47 200.00,296.08" fill="#1d4558" />
+<polygon points="218.00,227.55 236.00,217.16 236.00,296.08 218.00,306.47" fill="#183a4a" />
+<polygon points="200.00,217.16 218.00,206.77 236.00,217.16 218.00,227.55" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-13" data-state="recorded"><title>2026-11-13: 78,390,587 recorded tokens</title>
-<polygon points="200.00,272.90 218.00,283.30 218.00,329.56 200.00,319.17" fill="#1d4558" />
-<polygon points="218.00,283.30 236.00,272.90 236.00,319.17 218.00,329.56" fill="#183a4a" />
-<polygon points="200.00,272.90 218.00,262.51 236.00,272.90 218.00,283.30" fill="#235369" />
+<polygon points="180.00,261.36 198.00,271.75 198.00,318.02 180.00,307.62" fill="#1d4558" />
+<polygon points="198.00,271.75 216.00,261.36 216.00,307.62 198.00,318.02" fill="#183a4a" />
+<polygon points="180.00,261.36 198.00,250.96 216.00,261.36 198.00,271.75" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-14" data-state="recorded"><title>2026-11-14: 52,442,225 recorded tokens</title>
-<polygon points="180.00,293.08 198.00,303.47 198.00,341.11 180.00,330.72" fill="#1d4558" />
-<polygon points="198.00,303.47 216.00,293.08 216.00,330.72 198.00,341.11" fill="#183a4a" />
-<polygon points="180.00,293.08 198.00,282.69 216.00,293.08 198.00,303.47" fill="#235369" />
+<polygon points="160.00,281.54 178.00,291.93 178.00,329.56 160.00,319.17" fill="#1d4558" />
+<polygon points="178.00,291.93 196.00,281.54 196.00,319.17 178.00,329.56" fill="#183a4a" />
+<polygon points="160.00,281.54 178.00,271.14 196.00,281.54 178.00,291.93" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-15" data-state="recorded"><title>2026-11-15: 59,111,484 recorded tokens</title>
-<polygon points="320.00,232.86 338.00,243.26 338.00,283.38 320.00,272.98" fill="#1d4558" />
-<polygon points="338.00,243.26 356.00,232.86 356.00,272.98 338.00,283.38" fill="#183a4a" />
-<polygon points="320.00,232.86 338.00,222.47 356.00,232.86 338.00,243.26" fill="#235369" />
+<polygon points="300.00,221.32 318.00,231.71 318.00,271.83 300.00,261.44" fill="#1d4558" />
+<polygon points="318.00,231.71 336.00,221.32 336.00,261.44 318.00,271.83" fill="#183a4a" />
+<polygon points="300.00,221.32 318.00,210.93 336.00,221.32 318.00,231.71" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-16" data-state="recorded"><title>2026-11-16: 161,508,037 recorded tokens</title>
-<polygon points="300.00,221.00 318.00,231.39 318.00,294.92 300.00,284.53" fill="#1d4558" />
-<polygon points="318.00,231.39 336.00,221.00 336.00,284.53 318.00,294.92" fill="#183a4a" />
-<polygon points="300.00,221.00 318.00,210.61 336.00,221.00 318.00,231.39" fill="#235369" />
+<polygon points="280.00,209.45 298.00,219.85 298.00,283.38 280.00,272.98" fill="#1d4558" />
+<polygon points="298.00,219.85 316.00,209.45 316.00,272.98 298.00,283.38" fill="#183a4a" />
+<polygon points="280.00,209.45 298.00,199.06 316.00,209.45 298.00,219.85" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-17" data-state="recorded"><title>2026-11-17: 126,169,376 recorded tokens</title>
-<polygon points="280.00,238.65 298.00,249.04 298.00,306.47 280.00,296.08" fill="#1d4558" />
-<polygon points="298.00,249.04 316.00,238.65 316.00,296.08 298.00,306.47" fill="#183a4a" />
-<polygon points="280.00,238.65 298.00,228.26 316.00,238.65 298.00,249.04" fill="#235369" />
+<polygon points="260.00,227.10 278.00,237.50 278.00,294.92 260.00,284.53" fill="#1d4558" />
+<polygon points="278.00,237.50 296.00,227.10 296.00,284.53 278.00,294.92" fill="#183a4a" />
+<polygon points="260.00,227.10 278.00,216.71 296.00,227.10 278.00,237.50" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-18" data-state="recorded"><title>2026-11-18: 88,248,930 recorded tokens</title>
-<polygon points="260.00,258.67 278.00,269.06 278.00,318.02 260.00,307.62" fill="#1d4558" />
-<polygon points="278.00,269.06 296.00,258.67 296.00,307.62 278.00,318.02" fill="#183a4a" />
-<polygon points="260.00,258.67 278.00,248.27 296.00,258.67 278.00,269.06" fill="#235369" />
+<polygon points="240.00,247.12 258.00,257.51 258.00,306.47 240.00,296.08" fill="#1d4558" />
+<polygon points="258.00,257.51 276.00,247.12 276.00,296.08 258.00,306.47" fill="#183a4a" />
+<polygon points="240.00,247.12 258.00,236.73 276.00,247.12 258.00,257.51" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-19" data-state="recorded"><title>2026-11-19: 84,718,475 recorded tokens</title>
-<polygon points="240.00,271.15 258.00,281.54 258.00,329.56 240.00,319.17" fill="#1d4558" />
-<polygon points="258.00,281.54 276.00,271.15 276.00,319.17 258.00,329.56" fill="#183a4a" />
-<polygon points="240.00,271.15 258.00,260.75 276.00,271.15 258.00,281.54" fill="#235369" />
+<polygon points="220.00,259.60 238.00,269.99 238.00,318.02 220.00,307.62" fill="#1d4558" />
+<polygon points="238.00,269.99 256.00,259.60 256.00,307.62 238.00,318.02" fill="#183a4a" />
+<polygon points="220.00,259.60 238.00,249.21 256.00,259.60 238.00,269.99" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-20" data-state="recorded"><title>2026-11-20: 62,491,023 recorded tokens</title>
-<polygon points="220.00,289.42 238.00,299.81 238.00,341.11 220.00,330.72" fill="#1d4558" />
-<polygon points="238.00,299.81 256.00,289.42 256.00,330.72 238.00,341.11" fill="#183a4a" />
-<polygon points="220.00,289.42 238.00,279.03 256.00,289.42 238.00,299.81" fill="#235369" />
+<polygon points="200.00,277.87 218.00,288.27 218.00,329.56 200.00,319.17" fill="#1d4558" />
+<polygon points="218.00,288.27 236.00,277.87 236.00,319.17 218.00,329.56" fill="#183a4a" />
+<polygon points="200.00,277.87 218.00,267.48 236.00,277.87 218.00,288.27" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-21" data-state="recorded"><title>2026-11-21: 64,449,679 recorded tokens</title>
-<polygon points="200.00,300.31 218.00,310.70 218.00,352.66 200.00,342.26" fill="#1d4558" />
-<polygon points="218.00,310.70 236.00,300.31 236.00,342.26 218.00,352.66" fill="#183a4a" />
-<polygon points="200.00,300.31 218.00,289.91 236.00,300.31 218.00,310.70" fill="#235369" />
+<polygon points="180.00,288.76 198.00,299.15 198.00,341.11 180.00,330.72" fill="#1d4558" />
+<polygon points="198.00,299.15 216.00,288.76 216.00,330.72 198.00,341.11" fill="#183a4a" />
+<polygon points="180.00,288.76 198.00,278.37 216.00,288.76 198.00,299.15" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-22" data-state="recorded"><title>2026-11-22: 65,891,002 recorded tokens</title>
-<polygon points="340.00,242.09 358.00,252.49 358.00,294.92 340.00,284.53" fill="#1d4558" />
-<polygon points="358.00,252.49 376.00,242.09 376.00,284.53 358.00,294.92" fill="#183a4a" />
-<polygon points="340.00,242.09 358.00,231.70 376.00,242.09 358.00,252.49" fill="#235369" />
+<polygon points="320.00,230.55 338.00,240.94 338.00,283.38 320.00,272.98" fill="#1d4558" />
+<polygon points="338.00,240.94 356.00,230.55 356.00,272.98 338.00,283.38" fill="#183a4a" />
+<polygon points="320.00,230.55 338.00,220.15 356.00,230.55 338.00,240.94" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-23" data-state="recorded"><title>2026-11-23: 124,038,944 recorded tokens</title>
-<polygon points="320.00,239.07 338.00,249.46 338.00,306.47 320.00,296.08" fill="#1d4558" />
-<polygon points="338.00,249.46 356.00,239.07 356.00,296.08 338.00,306.47" fill="#183a4a" />
-<polygon points="320.00,239.07 338.00,228.67 356.00,239.07 338.00,249.46" fill="#235369" />
+<polygon points="300.00,227.52 318.00,237.91 318.00,294.92 300.00,284.53" fill="#1d4558" />
+<polygon points="318.00,237.91 336.00,227.52 336.00,284.53 318.00,294.92" fill="#183a4a" />
+<polygon points="300.00,227.52 318.00,217.13 336.00,227.52 318.00,237.91" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-24" data-state="recorded"><title>2026-11-24: 206,189,439 recorded tokens</title>
-<polygon points="300.00,237.89 318.00,248.28 318.00,318.02 300.00,307.62" fill="#1d4558" />
-<polygon points="318.00,248.28 336.00,237.89 336.00,307.62 318.00,318.02" fill="#183a4a" />
-<polygon points="300.00,237.89 318.00,227.50 336.00,237.89 318.00,248.28" fill="#235369" />
+<polygon points="280.00,226.34 298.00,236.74 298.00,306.47 280.00,296.08" fill="#1d4558" />
+<polygon points="298.00,236.74 316.00,226.34 316.00,296.08 298.00,306.47" fill="#183a4a" />
+<polygon points="280.00,226.34 298.00,215.95 316.00,226.34 298.00,236.74" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-25" data-state="recorded"><title>2026-11-25: 101,443,757 recorded tokens</title>
-<polygon points="280.00,266.97 298.00,277.36 298.00,329.56 280.00,319.17" fill="#1d4558" />
-<polygon points="298.00,277.36 316.00,266.97 316.00,319.17 298.00,329.56" fill="#183a4a" />
-<polygon points="280.00,266.97 298.00,256.58 316.00,266.97 298.00,277.36" fill="#235369" />
+<polygon points="260.00,255.42 278.00,265.82 278.00,318.02 260.00,307.62" fill="#1d4558" />
+<polygon points="278.00,265.82 296.00,255.42 296.00,307.62 278.00,318.02" fill="#183a4a" />
+<polygon points="260.00,255.42 278.00,245.03 296.00,255.42 278.00,265.82" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-26" data-state="recorded"><title>2026-11-26: 87,154,368 recorded tokens</title>
-<polygon points="260.00,282.05 278.00,292.44 278.00,341.11 260.00,330.72" fill="#1d4558" />
-<polygon points="278.00,292.44 296.00,282.05 296.00,330.72 278.00,341.11" fill="#183a4a" />
-<polygon points="260.00,282.05 278.00,271.65 296.00,282.05 278.00,292.44" fill="#235369" />
+<polygon points="240.00,270.50 258.00,280.89 258.00,329.56 240.00,319.17" fill="#1d4558" />
+<polygon points="258.00,280.89 276.00,270.50 276.00,319.17 258.00,329.56" fill="#183a4a" />
+<polygon points="240.00,270.50 258.00,260.11 276.00,270.50 258.00,280.89" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-27" data-state="recorded"><title>2026-11-27: 70,321,224 recorded tokens</title>
-<polygon points="240.00,298.41 258.00,308.80 258.00,352.66 240.00,342.26" fill="#1d4558" />
-<polygon points="258.00,308.80 276.00,298.41 276.00,342.26 258.00,352.66" fill="#183a4a" />
-<polygon points="240.00,298.41 258.00,288.02 276.00,298.41 258.00,308.80" fill="#235369" />
+<polygon points="220.00,286.86 238.00,297.26 238.00,341.11 220.00,330.72" fill="#1d4558" />
+<polygon points="238.00,297.26 256.00,286.86 256.00,330.72 238.00,341.11" fill="#183a4a" />
+<polygon points="220.00,286.86 238.00,276.47 256.00,286.86 238.00,297.26" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-28" data-state="recorded"><title>2026-11-28: 67,140,496 recorded tokens</title>
-<polygon points="220.00,310.97 238.00,321.36 238.00,364.20 220.00,353.81" fill="#1d4558" />
-<polygon points="238.00,321.36 256.00,310.97 256.00,353.81 238.00,364.20" fill="#183a4a" />
-<polygon points="220.00,310.97 238.00,300.58 256.00,310.97 238.00,321.36" fill="#235369" />
+<polygon points="200.00,299.42 218.00,309.81 218.00,352.66 200.00,342.26" fill="#1d4558" />
+<polygon points="218.00,309.81 236.00,299.42 236.00,342.26 218.00,352.66" fill="#183a4a" />
+<polygon points="200.00,299.42 218.00,289.03 236.00,299.42 218.00,309.81" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-29" data-state="recorded"><title>2026-11-29: 70,050,076 recorded tokens</title>
-<polygon points="360.00,252.31 378.00,262.70 378.00,306.47 360.00,296.08" fill="#1d4558" />
-<polygon points="378.00,262.70 396.00,252.31 396.00,296.08 378.00,306.47" fill="#183a4a" />
-<polygon points="360.00,252.31 378.00,241.92 396.00,252.31 378.00,262.70" fill="#235369" />
+<polygon points="340.00,240.76 358.00,251.15 358.00,294.92 340.00,284.53" fill="#1d4558" />
+<polygon points="358.00,251.15 376.00,240.76 376.00,284.53 358.00,294.92" fill="#183a4a" />
+<polygon points="340.00,240.76 358.00,230.37 376.00,240.76 358.00,251.15" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-11-30" data-state="recorded"><title>2026-11-30: 64,481,734 recorded tokens</title>
-<polygon points="340.00,265.65 358.00,276.05 358.00,318.02 340.00,307.62" fill="#1d4558" />
-<polygon points="358.00,276.05 376.00,265.65 376.00,307.62 358.00,318.02" fill="#183a4a" />
-<polygon points="340.00,265.65 358.00,255.26 376.00,265.65 358.00,276.05" fill="#235369" />
+<polygon points="320.00,254.11 338.00,264.50 338.00,306.47 320.00,296.08" fill="#1d4558" />
+<polygon points="338.00,264.50 356.00,254.11 356.00,296.08 338.00,306.47" fill="#183a4a" />
+<polygon points="320.00,254.11 338.00,243.71 356.00,254.11 338.00,264.50" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-01" data-state="recorded"><title>2026-12-01: 173,685,959 recorded tokens</title>
-<polygon points="320.00,253.81 338.00,264.20 338.00,329.56 320.00,319.17" fill="#1d4558" />
-<polygon points="338.00,264.20 356.00,253.81 356.00,319.17 338.00,329.56" fill="#183a4a" />
-<polygon points="320.00,253.81 338.00,243.42 356.00,253.81 338.00,264.20" fill="#235369" />
+<polygon points="300.00,242.26 318.00,252.66 318.00,318.02 300.00,307.62" fill="#1d4558" />
+<polygon points="318.00,252.66 336.00,242.26 336.00,307.62 318.00,318.02" fill="#183a4a" />
+<polygon points="300.00,242.26 318.00,231.87 336.00,242.26 318.00,252.66" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-02" data-state="recorded"><title>2026-12-02: 68,650,159 recorded tokens</title>
-<polygon points="300.00,287.39 318.00,297.78 318.00,341.11 300.00,330.72" fill="#1d4558" />
-<polygon points="318.00,297.78 336.00,287.39 336.00,330.72 318.00,341.11" fill="#183a4a" />
-<polygon points="300.00,287.39 318.00,277.00 336.00,287.39 318.00,297.78" fill="#235369" />
+<polygon points="280.00,275.84 298.00,286.24 298.00,329.56 280.00,319.17" fill="#1d4558" />
+<polygon points="298.00,286.24 316.00,275.84 316.00,319.17 298.00,329.56" fill="#183a4a" />
+<polygon points="280.00,275.84 298.00,265.45 316.00,275.84 298.00,286.24" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-03" data-state="recorded"><title>2026-12-03: 97,774,448 recorded tokens</title>
-<polygon points="280.00,290.93 298.00,301.32 298.00,352.66 280.00,342.26" fill="#1d4558" />
-<polygon points="298.00,301.32 316.00,290.93 316.00,342.26 298.00,352.66" fill="#183a4a" />
-<polygon points="280.00,290.93 298.00,280.54 316.00,290.93 298.00,301.32" fill="#235369" />
+<polygon points="260.00,279.38 278.00,289.77 278.00,341.11 260.00,330.72" fill="#1d4558" />
+<polygon points="278.00,289.77 296.00,279.38 296.00,330.72 278.00,341.11" fill="#183a4a" />
+<polygon points="260.00,279.38 278.00,268.99 296.00,279.38 278.00,289.77" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-04" data-state="recorded"><title>2026-12-04: 76,711,001 recorded tokens</title>
-<polygon points="260.00,308.03 278.00,318.42 278.00,364.20 260.00,353.81" fill="#1d4558" />
-<polygon points="278.00,318.42 296.00,308.03 296.00,353.81 278.00,364.20" fill="#183a4a" />
-<polygon points="260.00,308.03 278.00,297.64 296.00,308.03 278.00,318.42" fill="#235369" />
+<polygon points="240.00,296.48 258.00,306.88 258.00,352.66 240.00,342.26" fill="#1d4558" />
+<polygon points="258.00,306.88 276.00,296.48 276.00,342.26 258.00,352.66" fill="#183a4a" />
+<polygon points="240.00,296.48 258.00,286.09 276.00,296.48 258.00,306.88" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-05" data-state="recorded"><title>2026-12-05: 40,709,511 recorded tokens</title>
-<polygon points="240.00,332.70 258.00,343.10 258.00,375.75 240.00,365.36" fill="#1d4558" />
-<polygon points="258.00,343.10 276.00,332.70 276.00,365.36 258.00,375.75" fill="#183a4a" />
-<polygon points="240.00,332.70 258.00,322.31 276.00,332.70 258.00,343.10" fill="#235369" />
+<polygon points="220.00,321.16 238.00,331.55 238.00,364.20 220.00,353.81" fill="#1d4558" />
+<polygon points="238.00,331.55 256.00,321.16 256.00,353.81 238.00,364.20" fill="#183a4a" />
+<polygon points="220.00,321.16 238.00,310.76 256.00,321.16 238.00,331.55" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-06" data-state="recorded"><title>2026-12-06: 29,280,654 recorded tokens</title>
-<polygon points="380.00,280.85 398.00,291.24 398.00,318.02 380.00,307.62" fill="#1d4558" />
-<polygon points="398.00,291.24 416.00,280.85 416.00,307.62 398.00,318.02" fill="#183a4a" />
-<polygon points="380.00,280.85 398.00,270.46 416.00,280.85 398.00,291.24" fill="#235369" />
+<polygon points="360.00,269.30 378.00,279.69 378.00,306.47 360.00,296.08" fill="#1d4558" />
+<polygon points="378.00,279.69 396.00,269.30 396.00,296.08 378.00,306.47" fill="#183a4a" />
+<polygon points="360.00,269.30 378.00,258.91 396.00,269.30 378.00,279.69" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-07" data-state="recorded"><title>2026-12-07: 66,747,494 recorded tokens</title>
-<polygon points="360.00,276.45 378.00,286.85 378.00,329.56 360.00,319.17" fill="#1d4558" />
-<polygon points="378.00,286.85 396.00,276.45 396.00,319.17 378.00,329.56" fill="#183a4a" />
-<polygon points="360.00,276.45 378.00,266.06 396.00,276.45 378.00,286.85" fill="#235369" />
+<polygon points="340.00,264.91 358.00,275.30 358.00,318.02 340.00,307.62" fill="#1d4558" />
+<polygon points="358.00,275.30 376.00,264.91 376.00,307.62 358.00,318.02" fill="#183a4a" />
+<polygon points="340.00,264.91 358.00,254.52 376.00,264.91 358.00,275.30" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-08" data-state="recorded"><title>2026-12-08: 51,963,028 recorded tokens</title>
-<polygon points="340.00,293.27 358.00,303.66 358.00,341.11 340.00,330.72" fill="#1d4558" />
-<polygon points="358.00,303.66 376.00,293.27 376.00,330.72 358.00,341.11" fill="#183a4a" />
-<polygon points="340.00,293.27 358.00,282.88 376.00,293.27 358.00,303.66" fill="#235369" />
+<polygon points="320.00,281.72 338.00,292.11 338.00,329.56 320.00,319.17" fill="#1d4558" />
+<polygon points="338.00,292.11 356.00,281.72 356.00,319.17 338.00,329.56" fill="#183a4a" />
+<polygon points="320.00,281.72 338.00,271.33 356.00,281.72 338.00,292.11" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-09" data-state="recorded"><title>2026-12-09: 178,691,694 recorded tokens</title>
-<polygon points="320.00,276.19 338.00,286.58 338.00,352.66 320.00,342.26" fill="#1d4558" />
-<polygon points="338.00,286.58 356.00,276.19 356.00,342.26 338.00,352.66" fill="#183a4a" />
-<polygon points="320.00,276.19 338.00,265.79 356.00,276.19 338.00,286.58" fill="#235369" />
+<polygon points="300.00,264.64 318.00,275.03 318.00,341.11 300.00,330.72" fill="#1d4558" />
+<polygon points="318.00,275.03 336.00,264.64 336.00,330.72 318.00,341.11" fill="#183a4a" />
+<polygon points="300.00,264.64 318.00,254.25 336.00,264.64 318.00,275.03" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-10" data-state="recorded"><title>2026-12-10: 70,556,612 recorded tokens</title>
-<polygon points="300.00,309.88 318.00,320.28 318.00,364.20 300.00,353.81" fill="#1d4558" />
-<polygon points="318.00,320.28 336.00,309.88 336.00,353.81 318.00,364.20" fill="#183a4a" />
-<polygon points="300.00,309.88 318.00,299.49 336.00,309.88 318.00,320.28" fill="#235369" />
+<polygon points="280.00,298.34 298.00,308.73 298.00,352.66 280.00,342.26" fill="#1d4558" />
+<polygon points="298.00,308.73 316.00,298.34 316.00,342.26 298.00,352.66" fill="#183a4a" />
+<polygon points="280.00,298.34 298.00,287.95 316.00,298.34 298.00,308.73" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-11" data-state="recorded"><title>2026-12-11: 153,465,663 recorded tokens</title>
-<polygon points="280.00,303.11 298.00,313.50 298.00,375.75 280.00,365.36" fill="#1d4558" />
-<polygon points="298.00,313.50 316.00,303.11 316.00,365.36 298.00,375.75" fill="#183a4a" />
-<polygon points="280.00,303.11 298.00,292.71 316.00,303.11 298.00,313.50" fill="#235369" />
+<polygon points="260.00,291.56 278.00,301.95 278.00,364.20 260.00,353.81" fill="#1d4558" />
+<polygon points="278.00,301.95 296.00,291.56 296.00,353.81 278.00,364.20" fill="#183a4a" />
+<polygon points="260.00,291.56 278.00,281.17 296.00,291.56 278.00,301.95" fill="#235369" />
 </g>
 <g class="tower" data-date="2026-12-12" data-state="recorded"><title>2026-12-12: 80,351,077 recorded tokens</title>
-<polygon points="260.00,330.08 278.00,340.48 278.00,387.30 260.00,376.91" fill="#1d4558" />
-<polygon points="278.00,340.48 296.00,330.08 296.00,376.91 278.00,387.30" fill="#183a4a" />
-<polygon points="260.00,330.08 278.00,319.69 296.00,330.08 278.00,340.48" fill="#235369" />
+<polygon points="240.00,318.54 258.00,328.93 258.00,375.75 240.00,365.36" fill="#1d4558" />
+<polygon points="258.00,328.93 276.00,318.54 276.00,365.36 258.00,375.75" fill="#183a4a" />
+<polygon points="240.00,318.54 258.00,308.14 276.00,318.54 258.00,328.93" fill="#235369" />
+</g>
+<g class="tower" data-date="2026-12-13" data-state="recorded"><title>2026-12-13: 128,558,748 recorded tokens</title>
+<polygon points="380.00,249.74 398.00,260.13 398.00,318.02 380.00,307.62" fill="#1d4558" />
+<polygon points="398.00,260.13 416.00,249.74 416.00,307.62 398.00,318.02" fill="#183a4a" />
+<polygon points="380.00,249.74 398.00,239.35 416.00,249.74 398.00,260.13" fill="#235369" />
+</g>
+<g data-date="2026-12-14" data-state="missing"><title>2026-12-14: not yet returned</title>
+<polygon points="360.00,319.17 378.00,308.78 396.00,319.17 378.00,329.56" fill="#081322" stroke="#1e3349" stroke-width=".55" stroke-dasharray="1.7 2"/>
+</g>
+<g data-date="2026-12-15" data-state="missing"><title>2026-12-15: not yet returned</title>
+<polygon points="340.00,330.72 358.00,320.33 376.00,330.72 358.00,341.11" fill="#081322" stroke="#1e3349" stroke-width=".55" stroke-dasharray="1.7 2"/>
+</g>
+<g data-date="2026-12-16" data-state="missing"><title>2026-12-16: not yet returned</title>
+<polygon points="320.00,342.26 338.00,331.87 356.00,342.26 338.00,352.66" fill="#081322" stroke="#1e3349" stroke-width=".55" stroke-dasharray="1.7 2"/>
+</g>
+<g data-date="2026-12-17" data-state="missing"><title>2026-12-17: not yet returned</title>
+<polygon points="300.00,353.81 318.00,343.42 336.00,353.81 318.00,364.20" fill="#081322" stroke="#1e3349" stroke-width=".55" stroke-dasharray="1.7 2"/>
+</g>
+<g data-date="2026-12-18" data-state="missing"><title>2026-12-18: not yet returned</title>
+<polygon points="280.00,365.36 298.00,354.97 316.00,365.36 298.00,375.75" fill="#081322" stroke="#1e3349" stroke-width=".55" stroke-dasharray="1.7 2"/>
+</g>
+<g data-date="2026-12-19" data-state="missing"><title>2026-12-19: not yet returned</title>
+<polygon points="260.00,376.91 278.00,366.51 296.00,376.91 278.00,387.30" fill="#081322" stroke="#1e3349" stroke-width=".55" stroke-dasharray="1.7 2"/>
 </g>
 </g>
 <text x="22" y="552" font-size="10" fill="#9199aa" font-weight="400" text-anchor="start" letter-spacing=".6">LOG HEIGHT · MINT NIGHT VIEW</text>
