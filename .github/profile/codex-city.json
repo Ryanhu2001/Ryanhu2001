@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "source": "Token Monitor automatic export: daily.perClient.codex.tokens",
-  "sourceUpdatedAt": "2026-12-24T01:25:31+00:00",
-  "updatedAt": "2026-12-24T01:28:21+00:00",
+  "sourceUpdatedAt": "2026-12-25T01:28:50+00:00",
+  "updatedAt": "2026-12-25T01:28:50+00:00",
   "metric": "Codex exported total; cache and reasoning are already included, never added again",
   "dateBasis": "Token Monitor exported dates without conversion; current Asia/Shanghai date excluded",
   "coverage": {
     "firstReturnedDate": "2026-07-20",
-    "through": "2026-12-23",
-    "returnedDays": 157,
+    "through": "2026-12-24",
+    "returnedDays": 158,
     "missingDates": [],
     "allDevicesComplete": "not established"
   },
-  "recordedTokens": 73844882718,
+  "recordedTokens": 74201951077,
   "dailyUsageBuckets": [
     {
       "startDate": "2026-07-20",
@@ -641,6 +641,10 @@
     {
       "startDate": "2026-12-23",
       "tokens": 440872782
+    },
+    {
+      "startDate": "2026-12-24",
+      "tokens": 357068359
     }
   ]
 }
